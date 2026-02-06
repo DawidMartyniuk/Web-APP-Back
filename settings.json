@@ -1,0 +1,10 @@
+{
+    "php.validate.executablePath": "C:\\php\\php.exe",
+    "php.executablePath": "C:\\php\\php.exe",
+    "intelephense.environment.includePaths": [
+        "c:/vue-project/Web-APP-Back/vendor",
+        "c:/vue-project/Web-APP-Back/vendor/laravel/framework/src"
+    ],
+    "intelephense.files.maxSize": 5000000,
+    "intelephense.trace.server": "off"
+}
